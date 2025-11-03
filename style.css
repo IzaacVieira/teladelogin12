@@ -1,0 +1,57 @@
+/* Fundo do site */
+body {
+    background-color: #cbe200; /* Verde-limão */
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Caixa preta do meio */
+.container {
+    background-color: black;
+    color: white;
+    padding: 40px;
+    border-radius: 10px;
+    width: 700px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 10px 0 5px;
+    margin-left: 65px;
+}
+
+/* Caixas para colocar o texto */
+input {
+    width: 80%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Botão */
+button {
+    background-color: #d30c1f;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #b50b1a;
+}
